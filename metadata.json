@@ -1,0 +1,8 @@
+{
+  "name": "HeartCraft",
+  "description": "Craft and share interactive keepsake cards, love letters, and celebration surprises with tactile rituals and custom melodies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
